@@ -1,0 +1,149 @@
+{
+  "long_edge": 600,
+  "severities": [
+    "none",
+    "weak",
+    "medium",
+    "strong"
+  ],
+  "seeds": [
+    0
+  ],
+  "images": [
+    {
+      "name": "img00.png",
+      "source": "met_14170.jpg",
+      "shape": [
+        390,
+        599,
+        3
+      ]
+    },
+    {
+      "name": "img01.png",
+      "source": "met_189543.jpg",
+      "shape": [
+        600,
+        357,
+        3
+      ]
+    },
+    {
+      "name": "img02.png",
+      "source": "met_248130.jpg",
+      "shape": [
+        600,
+        191,
+        3
+      ]
+    },
+    {
+      "name": "img03.png",
+      "source": "met_256186.jpg",
+      "shape": [
+        600,
+        440,
+        3
+      ]
+    },
+    {
+      "name": "img04.png",
+      "source": "met_38023.jpg",
+      "shape": [
+        441,
+        600,
+        3
+      ]
+    },
+    {
+      "name": "img05.png",
+      "source": "met_38024.jpg",
+      "shape": [
+        446,
+        599,
+        3
+      ]
+    },
+    {
+      "name": "img06.png",
+      "source": "met_40323.jpg",
+      "shape": [
+        600,
+        545,
+        3
+      ]
+    },
+    {
+      "name": "img07.png",
+      "source": "met_449863.jpg",
+      "shape": [
+        293,
+        599,
+        3
+      ]
+    },
+    {
+      "name": "img08.png",
+      "source": "met_51776.jpg",
+      "shape": [
+        600,
+        231,
+        3
+      ]
+    },
+    {
+      "name": "img09.png",
+      "source": "met_51797.jpg",
+      "shape": [
+        430,
+        599,
+        3
+      ]
+    },
+    {
+      "name": "img10.png",
+      "source": "met_51867.jpg",
+      "shape": [
+        488,
+        600,
+        3
+      ]
+    },
+    {
+      "name": "img11.png",
+      "source": "met_51868.jpg",
+      "shape": [
+        487,
+        600,
+        3
+      ]
+    },
+    {
+      "name": "img12.png",
+      "source": "met_53750.jpg",
+      "shape": [
+        600,
+        560,
+        3
+      ]
+    },
+    {
+      "name": "img13.png",
+      "source": "met_57329.jpg",
+      "shape": [
+        480,
+        600,
+        3
+      ]
+    },
+    {
+      "name": "img14.png",
+      "source": "met_57339.jpg",
+      "shape": [
+        600,
+        166,
+        3
+      ]
+    }
+  ]
+}
